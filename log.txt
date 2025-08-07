@@ -1,0 +1,128 @@
+OpenSTA 2.6.0 dfb95b1cfe Copyright (c) 2024, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Warning: src/tt_um_ultrasword_jonz9.v line 559, module sg13g2_inv_1 not found. Creating black box for _282_.
+Warning: src/tt_um_ultrasword_jonz9.v line 571, module sg13g2_or2_1 not found. Creating black box for _288_.
+Warning: src/tt_um_ultrasword_jonz9.v line 574, module sg13g2_xor2_1 not found. Creating black box for _289_.
+Warning: src/tt_um_ultrasword_jonz9.v line 577, module sg13g2_nand2_1 not found. Creating black box for _290_.
+Warning: src/tt_um_ultrasword_jonz9.v line 580, module sg13g2_and2_1 not found. Creating black box for _291_.
+Warning: src/tt_um_ultrasword_jonz9.v line 583, module sg13g2_xnor2_1 not found. Creating black box for _292_.
+Warning: src/tt_um_ultrasword_jonz9.v line 613, module sg13g2_inv_2 not found. Creating black box for _302_.
+Warning: src/tt_um_ultrasword_jonz9.v line 615, module sg13g2_nor2b_2 not found. Creating black box for _303_.
+Warning: src/tt_um_ultrasword_jonz9.v line 618, module sg13g2_nand2_2 not found. Creating black box for _304_.
+Warning: src/tt_um_ultrasword_jonz9.v line 621, module sg13g2_nor2_1 not found. Creating black box for _305_.
+Warning: src/tt_um_ultrasword_jonz9.v line 624, module sg13g2_o21ai_1 not found. Creating black box for _306_.
+Warning: src/tt_um_ultrasword_jonz9.v line 628, module sg13g2_a21oi_1 not found. Creating black box for _307_.
+Warning: src/tt_um_ultrasword_jonz9.v line 632, module sg13g2_nand3_1 not found. Creating black box for _308_.
+Warning: src/tt_um_ultrasword_jonz9.v line 649, module sg13g2_nand2b_2 not found. Creating black box for _313_.
+Warning: src/tt_um_ultrasword_jonz9.v line 675, module sg13g2_nand2b_1 not found. Creating black box for _321_.
+Warning: src/tt_um_ultrasword_jonz9.v line 680, module sg13g2_nor2b_1 not found. Creating black box for _323_.
+Warning: src/tt_um_ultrasword_jonz9.v line 711, module sg13g2_nor3_1 not found. Creating black box for _332_.
+Warning: src/tt_um_ultrasword_jonz9.v line 723, module sg13g2_mux2_1 not found. Creating black box for _335_.
+Warning: src/tt_um_ultrasword_jonz9.v line 766, module sg13g2_a22oi_1 not found. Creating black box for _347_.
+Warning: src/tt_um_ultrasword_jonz9.v line 850, module sg13g2_and3_1 not found. Creating black box for _370_.
+Warning: src/tt_um_ultrasword_jonz9.v line 863, module sg13g2_or4_1 not found. Creating black box for _374_.
+Warning: src/tt_um_ultrasword_jonz9.v line 882, module sg13g2_nor3_2 not found. Creating black box for _379_.
+Warning: src/tt_um_ultrasword_jonz9.v line 886, module sg13g2_or3_1 not found. Creating black box for _380_.
+Warning: src/tt_um_ultrasword_jonz9.v line 921, module sg13g2_and4_2 not found. Creating black box for _390_.
+Warning: src/tt_um_ultrasword_jonz9.v line 965, module sg13g2_and4_1 not found. Creating black box for _401_.
+Warning: src/tt_um_ultrasword_jonz9.v line 974, module sg13g2_nor4_2 not found. Creating black box for _403_.
+Warning: src/tt_um_ultrasword_jonz9.v line 1292, module sg13g2_dfrbp_1 not found. Creating black box for _490_.
+Warning: src/tt_um_ultrasword_jonz9.v line 1702, module sg13g2_tiehi not found. Creating black box for tt_um_ultrasword_jonz9_8.
+Warning: src/tt_um_ultrasword_jonz9.v line 1709, module sg13g2_buf_2 not found. Creating black box for clkbuf_0_clk.
+Warning: src/tt_um_ultrasword_jonz9.v line 1713, module sg13g2_buf_1 not found. Creating black box for _581_.
+Warning: src/tt_um_ultrasword_jonz9.v line 1725, module sg13g2_buf_4 not found. Creating black box for fanout62.
+Warning: src/tt_um_ultrasword_jonz9.v line 1814, module sg13g2_dlygate4sd3_1 not found. Creating black box for hold1.
+Warning: src/tt_um_ultrasword_jonz9.v line 2076, module sg13g2_decap_8 not found. Creating black box for FILLER_0_0.
+Warning: src/tt_um_ultrasword_jonz9.v line 2134, module sg13g2_fill_2 not found. Creating black box for FILLER_0_406.
+Warning: src/tt_um_ultrasword_jonz9.v line 2135, module sg13g2_fill_1 not found. Creating black box for FILLER_0_408.
+Warning: src/tt_um_ultrasword_jonz9.v line 3257, module sg13g2_decap_4 not found. Creating black box for FILLER_19_287.
+=== DEBUG: All ports ===
+Port: clk
+Port: ena
+Port: rst_n
+Port: ui_in[7]
+Port: ui_in[6]
+Port: ui_in[5]
+Port: ui_in[4]
+Port: ui_in[3]
+Port: ui_in[2]
+Port: ui_in[1]
+Port: ui_in[0]
+Port: uio_in[7]
+Port: uio_in[6]
+Port: uio_in[5]
+Port: uio_in[4]
+Port: uio_in[3]
+Port: uio_in[2]
+Port: uio_in[1]
+Port: uio_in[0]
+Port: uio_oe[7]
+Port: uio_oe[6]
+Port: uio_oe[5]
+Port: uio_oe[4]
+Port: uio_oe[3]
+Port: uio_oe[2]
+Port: uio_oe[1]
+Port: uio_oe[0]
+Port: uio_out[7]
+Port: uio_out[6]
+Port: uio_out[5]
+Port: uio_out[4]
+Port: uio_out[3]
+Port: uio_out[2]
+Port: uio_out[1]
+Port: uio_out[0]
+Port: uo_out[7]
+Port: uo_out[6]
+Port: uo_out[5]
+Port: uo_out[4]
+Port: uo_out[3]
+Port: uo_out[2]
+Port: uo_out[1]
+Port: uo_out[0]
+=== TIMING ANALYSIS FOR UART TEST ===
+Clock: 50MHz (20ns period)
+Test sequence: 2 high bits + 1111111
+Expected: 8 clock cycles per bit
+Monitoring: uo_out[1] (uart_valid), uo_out[6,5,3,2] (decode_out)
+=== DEBUG: Clocks created ===
+Clock: clk Period: 20.000000ns
+=== DEBUG: Critical paths ===
+Input: ui_in[0] (UART RX)
+Outputs: uo_out[1] (uart_valid), uo_out[6,5,3,2] (decode_out[3:0])
+Marker A
+No paths found.
+Clock clk
+No launch/capture paths found.
+
+                                                          Not   
+Check type                        Total    Annotated   Annotated
+----------------------------------------------------------------
+----------------------------------------------------------------
+                                      0           0           0
+No paths found.
+No paths found.
+Startpoint: clk (clock source 'clk')
+Endpoint: clkbuf_0_clk/A (internal pin)
+Path Group: unconstrained
+Path Type: max
+Corner: ff
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00   10.00 v clk (in)
+   0.00   10.00 v clkbuf_0_clk/A (sg13g2_buf_2)
+          10.00   data arrival time
+---------------------------------------------------------
+(Path is unconstrained)
+
+
+=== UART TIMING SUMMARY ===
+At 50MHz with 8 cycles per bit:
+Bit period = 8 * 20ns = 160ns
+UART baud rate = 6.25MHz / 8 = 781.25 kbaud
+% 
